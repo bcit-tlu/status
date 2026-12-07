@@ -2,6 +2,6 @@ url: https://grafana.ltc.bcit.ca/api/datasources/proxy/uid/prometheus/api/v1/que
 status: up
 code: 200
 responseTime: 311
-lastUpdated: 2026-12-06T23:06:19.166Z
+lastUpdated: 2026-12-07T23:07:02.890Z
 startTime: 2026-08-18T17:48:14.523Z
 generator: Upptime <https://github.com/upptime/upptime>
