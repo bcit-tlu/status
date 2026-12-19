@@ -98,7 +98,7 @@
     "slug": "h5-p",
     "status": "up",
     "uptime": "97.12%",
-    "uptimeDay": "63.38%",
+    "uptimeDay": "68.63%",
     "uptimeWeek": "85.55%",
     "uptimeMonth": "96.67%",
     "uptimeYear": "97.12%",
@@ -187,11 +187,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/ltc.bcit.ca.ico",
     "slug": "legacy-apps",
     "status": "down",
-    "uptime": "99.67%",
-    "uptimeDay": "54.51%",
-    "uptimeWeek": "93.50%",
-    "uptimeMonth": "98.50%",
-    "uptimeYear": "99.67%",
+    "uptime": "99.65%",
+    "uptimeDay": "49.26%",
+    "uptimeWeek": "92.75%",
+    "uptimeMonth": "98.33%",
+    "uptimeYear": "99.65%",
     "time": 269,
     "timeDay": 193,
     "timeWeek": 139,
@@ -201,7 +201,7 @@
       "2026-10-03": 158,
       "2026-10-25": 532,
       "2026-11-12": 35,
-      "2026-12-19": 453,
+      "2026-12-19": 529,
       "2026-12-18": 202
     }
   },
@@ -303,9 +303,9 @@
     "slug": "tech-ops-docs",
     "status": "up",
     "uptime": "99.77%",
-    "uptimeDay": "99.54%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.77%",
     "time": 364,
     "timeDay": 282,
@@ -314,8 +314,7 @@
     "timeYear": 364,
     "dailyMinutesDown": {
       "2026-10-03": 157,
-      "2026-10-25": 513,
-      "2026-12-19": 7
+      "2026-10-25": 513
     }
   },
   {
@@ -323,17 +322,17 @@
     "url": "https://grafana.ltc.bcit.ca/api/datasources/proxy/uid/prometheus/api/v1/query?query=ALERTS%7Balertname%3D%22Watchdog%22%2Calertstate%3D%22firing%22%7D",
     "icon": "https://icons.duckduckgo.com/ip3/grafana.ltc.bcit.ca.ico",
     "slug": "monitoring-deadman",
-    "status": "up",
+    "status": "down",
     "uptime": "98.22%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.22%",
-    "time": 296,
-    "timeDay": 394,
-    "timeWeek": 227,
-    "timeMonth": 281,
-    "timeYear": 296,
+    "time": 295,
+    "timeDay": 302,
+    "timeWeek": 225,
+    "timeMonth": 279,
+    "timeYear": 295,
     "dailyMinutesDown": {
       "2026-08-18": 820,
       "2026-08-20": 30,
@@ -341,7 +340,8 @@
       "2026-09-06": 1129,
       "2026-10-03": 156,
       "2026-10-06": 66,
-      "2026-10-25": 505
+      "2026-10-25": 505,
+      "2026-12-19": 1
     }
   },
   {
@@ -349,17 +349,17 @@
     "url": "https://grafana.ltc.bcit.ca/api/datasources/proxy/uid/prometheus/api/v1/query?query=up%7Bjob%3D%22kps-alertmanager%22%7D%20%3D%3D%201",
     "icon": "https://icons.duckduckgo.com/ip3/grafana.ltc.bcit.ca.ico",
     "slug": "alertmanager-stable",
-    "status": "up",
+    "status": "down",
     "uptime": "92.42%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "92.42%",
-    "time": 176,
-    "timeDay": 300,
-    "timeWeek": 120,
-    "timeMonth": 159,
-    "timeYear": 176,
+    "time": 177,
+    "timeDay": 309,
+    "timeWeek": 145,
+    "timeMonth": 164,
+    "timeYear": 177,
     "dailyMinutesDown": {
       "2026-08-18": 979,
       "2026-08-20": 30,
@@ -374,7 +374,8 @@
       "2026-10-08": 1440,
       "2026-10-07": 1440,
       "2026-10-06": 1117,
-      "2026-10-25": 500
+      "2026-10-25": 500,
+      "2026-12-19": 0
     }
   }
 ]
